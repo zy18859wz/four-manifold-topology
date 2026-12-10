@@ -1,0 +1,11 @@
+.DS_Store
+.lake/
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+*.o
+*.a
+*.dylib
+*.so
+*.exe

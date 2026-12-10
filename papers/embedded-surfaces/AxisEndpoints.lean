@@ -1,0 +1,12 @@
+import ActualOddFirstRigidity
+import ActualEvenFirstRigidity
+import ActualEvenFirstKernel
+import ActualEvenFirstAxis
+import ActualOddFirstAxis
+
+#print axioms EmbeddedSurfaces.Geometry.Seed.ActualEvenFirstAxis.smooth
+#print axioms EmbeddedSurfaces.Geometry.Seed.ActualOddFirstAxis.realized
+#print axioms EmbeddedSurfaces.Geometry.Seed.OddGeometricAxis.root_free
+#print axioms EmbeddedSurfaces.Geometry.Seed.ActualEvenFirstKernel.realized
+#print axioms EmbeddedSurfaces.Geometry.Seed.ActualEvenFirstRigidity.realized
+#print axioms EmbeddedSurfaces.Geometry.Seed.ActualOddFirstRigidity.realized

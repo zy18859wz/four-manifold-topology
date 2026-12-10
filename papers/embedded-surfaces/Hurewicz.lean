@@ -1,0 +1,8 @@
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.HomologyLift
+
+#print axioms TauCeti.HurewiczOne.hurewiczHomologyAddEquiv
+#print axioms TauCeti.HurewiczOne.homologyMap_hurewiczHomologyAddEquiv
+#print axioms TauCeti.HurewiczOne.homologyMap_hurewiczHomologyAddEquiv_mapOfEq
+#print axioms TauCeti.HurewiczOne.hurewiczHomologyAddEquiv_fundamentalGroupMulEquivOfPath
+#print axioms TauCeti.HurewiczOne.homologyLift_unique
+#print axioms TauCeti.HurewiczOne.exact_homologyMap_homologyLift
