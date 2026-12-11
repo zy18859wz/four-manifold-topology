@@ -1,6 +1,6 @@
 # Four-manifold topology
 
-Lean 4 formalizations of results in smooth four-manifold topology, carried out by AI under the direction of Weizhe Niu.
+Lean 4 formalizations of results in four-manifold topology, carried out by AI under the direction of Weizhe Niu.
 
 ## Formalized papers
 
