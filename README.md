@@ -10,7 +10,7 @@ Theorem 1.1 and Corollary 1.2 are formalized conditional on twelve packages of c
 
 [Lean proofs](papers/embedded-surfaces/IXClassical.lean) · [Theorem statements](papers/embedded-surfaces/EmbeddedSurfaces/Geometry/Targets.lean)
 
-**[Surface concordance in 4-manifolds and isotopy in products with ℝ](https://arxiv.org/abs/2606.29122)** (forthcoming revision)
+**[Surface concordance in 4-manifolds and isotopy in products with ℝ](https://arxiv.org/abs/2606.29122)** 
 
 Both main theorems and their supporting results are formalized relative to explicitly stated classical results.
 
