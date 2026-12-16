@@ -15,3 +15,9 @@ Theorem 1.1 and Corollary 1.2 are formalized conditional on twelve packages of c
 Both main theorems and their supporting results are formalized relative to explicitly stated classical results.
 
 [Lean formalization](papers/surface-concordance) · [Theorem 1.1](papers/surface-concordance/SurfaceConcordance/Theorem11.lean) · [Theorem 1.2](papers/surface-concordance/SurfaceConcordance/EightGraphMain.lean)
+
+**[Exotic Brunnian links in the 4-sphere](https://arxiv.org/abs/2612.24128)**
+
+All numbered results and the cyclic surgery invariant are formalized relative to explicit classical hypotheses. The existence of a two-knot satisfying (1.1) is assumed where needed.
+
+[Lean formalization](papers/brunnian-links) · [Theorem A](papers/brunnian-links/Brunnian/Paper/SectionThree.lean#L92) · [Theorem B](papers/brunnian-links/Brunnian/Paper/SectionFour.lean#L70)
